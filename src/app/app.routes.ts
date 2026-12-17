@@ -4,6 +4,7 @@ import { ListaProducto } from './components/lista-producto/lista-producto';
 import { ListaMercaderia } from './components/lista-mercaderia/lista-mercaderia';
 import { ListaMercaderiaDetalle } from './components/lista-mercaderia-detalle/lista-mercaderia-detalle';
 import { RegistroAutor } from './components/registro-autor/registro-autor';
+import { CrudRevista } from './components/crud-revista/crud-revista';
 
 export const routes: Routes = [
 
@@ -20,4 +21,6 @@ export const routes: Routes = [
     // Registro de autor
     { path: 'registroAutor', component: RegistroAutor },
 
+    // CRUD Revista
+    { path: 'crudRevista', component: CrudRevista },
 ];
